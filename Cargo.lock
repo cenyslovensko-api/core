@@ -34,9 +34,9 @@ checksum = "940b3a0ca603d1eade50a4846a2afffd5ef57a9feac2c0e2ec2e14f9ead76000"
 
 [[package]]
 name = "anyhow"
-version = "1.0.104"
+version = "1.0.105"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "330a5ed07fa54e4702c9d6c4174f74427fc0ef6e214bbd677ae50a5099946470"
+checksum = "2cb931c189b85683d69a5cfad41d4d418671e1ac413dd209f3f2fc31e3cfd902"
 
 [[package]]
 name = "assert-json-diff"
@@ -171,7 +171,7 @@ dependencies = [
 
 [[package]]
 name = "cenyslovensko_api"
-version = "0.1.14"
+version = "0.1.17"
 dependencies = [
  "cenyslovensko_product_api",
  "cenyslovensko_vendor_api",
@@ -182,7 +182,7 @@ dependencies = [
 
 [[package]]
 name = "cenyslovensko_product_api"
-version = "0.1.14"
+version = "0.1.17"
 dependencies = [
  "cenyslovensko_web_client",
  "criterion",
@@ -196,7 +196,7 @@ dependencies = [
 
 [[package]]
 name = "cenyslovensko_rpc_server"
-version = "0.1.14"
+version = "0.1.17"
 dependencies = [
  "anyhow",
  "cenyslovensko_api",
@@ -208,7 +208,7 @@ dependencies = [
 
 [[package]]
 name = "cenyslovensko_vendor_api"
-version = "0.1.14"
+version = "0.1.17"
 dependencies = [
  "cenyslovensko_web_client",
  "criterion",
@@ -222,7 +222,7 @@ dependencies = [
 
 [[package]]
 name = "cenyslovensko_version_api"
-version = "0.1.14"
+version = "0.1.17"
 dependencies = [
  "cenyslovensko_web_client",
  "criterion",
@@ -236,7 +236,7 @@ dependencies = [
 
 [[package]]
 name = "cenyslovensko_web_client"
-version = "0.1.14"
+version = "0.1.17"
 dependencies = [
  "derive_more",
  "miette",
